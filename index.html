@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wahyu Gustian — Portofolio Profesional Keamanan &amp; Operasional</title>
+  <meta name="description" content="Portofolio resmi Wahyu Gustian (Jakarta, 5 Agustus 1999). Security Guard, Teknisi Mesin ATM, Kurir, dan Cleaning Service." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --canvas: #FAF8F4;
+      --surface: #FFFFFF;
+      --khaki-soft: #F3EDE1;
+      --khaki: #EDE5D4;
+      --khaki-border: #DDD2BE;
+      --brown: #2B1D14;
+      --brown-hover: #3D2A1E;
+      --muted: #5E4F44;
+      --gold: #A97C24;
+      --gold-bright: #C99D3B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--canvas);
+      color: var(--brown);
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, .display { font-family: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(250, 248, 244, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--khaki-border);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 32px;
+      height: 68px; max-width: 1180px; margin: 0 auto; padding: 0 24px;
+    }
+    .brand {
+      font-family: "Outfit", sans-serif;
+      font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em;
+      white-space: nowrap; flex-shrink: 0;
+    }
+    .nav { display: flex; align-items: center; gap: 28px; }
+    .nav a {
+      font-size: 0.9rem; font-weight: 500; color: var(--muted);
+      white-space: nowrap; flex-shrink: 0;
+      padding: 4px 0; border-bottom: 2px solid transparent;
+      transition: color 180ms ease, border-color 180ms ease;
+    }
+    .nav a:hover { color: var(--brown); border-bottom-color: var(--gold); }
+
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: var(--brown); color: #FAF8F4;
+      padding: 10px 20px; border-radius: 8px; border: 1px solid var(--brown);
+      font-size: 0.875rem; font-weight: 600; white-space: nowrap; flex-shrink: 0;
+      transition: background 180ms ease;
+    }
+    .btn-primary:hover { background: var(--brown-hover); }
+    .btn-secondary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: var(--surface); color: var(--brown);
+      padding: 10px 20px; border-radius: 8px; border: 1px solid var(--khaki-border);
+      font-size: 0.875rem; font-weight: 600; white-space: nowrap; flex-shrink: 0;
+      transition: background 180ms ease, border-color 180ms ease;
+    }
+    .btn-secondary:hover { background: var(--khaki-soft); border-color: var(--gold); }
+
+    /* Hero */
+    .hero { padding: 48px 0 36px; }
+    .hero-split {
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 40px; align-items: stretch;
+    }
+    .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 8px 0; }
+    .kicker {
+      font-size: 0.82rem; font-weight: 600; color: var(--gold);
+      letter-spacing: 0.02em; margin-bottom: 14px;
+    }
+    .hero-title {
+      font-size: clamp(2.1rem, 3.8vw, 3.35rem);
+      font-weight: 700; line-height: 1.12; letter-spacing: -0.025em;
+      text-wrap: balance; margin-bottom: 20px; color: var(--brown);
+    }
+    .hero-lead { font-size: 1.02rem; color: var(--muted); max-width: 60ch; margin-bottom: 28px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .hero-right {
+      position: relative; min-height: 360px; border-radius: 14px; overflow: hidden;
+      background: var(--khaki); border: 1px solid var(--khaki-border);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .hero-crest-stage {
+      width: 100%; height: 100%; padding: 40px 24px; text-align: center;
+      background: linear-gradient(155deg, #F5EFE2 0%, #E7DCC6 100%);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+    }
+    .hero-svg-crest { width: 112px; height: 112px; margin-bottom: 18px; }
+    .crest-caption { font-family: "Outfit", sans-serif; font-weight: 700; font-size: 1.1rem; color: var(--brown); }
+    .crest-sub { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+
+    /* Biodata Strip */
+    .biodata-strip {
+      margin-top: 32px; display: grid; grid-template-columns: repeat(4, 1fr);
+      background: var(--surface); border: 1px solid var(--khaki-border); border-radius: 12px;
+      overflow: hidden;
+    }
+    .biodata-cell { padding: 20px 22px; border-right: 1px solid var(--khaki-border); }
+    .biodata-cell:last-child { border-right: none; }
+    .biodata-label { font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
+    .biodata-value { font-size: 1rem; font-weight: 600; color: var(--brown); }
+
+    /* Sections */
+    .section { padding: 56px 0; border-top: 1px solid var(--khaki-border); }
+    .section-head {
+      display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+      gap: 20px; margin-bottom: 32px;
+    }
+    .section-title {
+      font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 700; letter-spacing: -0.02em;
+      text-wrap: balance;
+    }
+    .section-sub { font-size: 0.94rem; color: var(--muted); max-width: 58ch; margin-top: 6px; }
+
+    /* Profil */
+    .prose-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: start; }
+    .prose p + p { margin-top: 16px; }
+    .prose p { color: var(--muted); font-size: 0.98rem; }
+    .values-stack {
+      background: var(--khaki-soft); border: 1px solid var(--khaki-border);
+      border-radius: 12px; padding: 24px;
+    }
+    .value-row { padding: 14px 0; border-bottom: 1px solid var(--khaki-border); }
+    .value-row:first-child { padding-top: 0; }
+    .value-row:last-child { padding-bottom: 0; border-bottom: none; }
+    .value-title { font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; }
+    .value-detail { font-size: 0.88rem; color: var(--muted); }
+
+    /* Tabs */
+    .segmented {
+      display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px;
+      background: var(--khaki); border: 1px solid var(--khaki-border); border-radius: 10px;
+    }
+    .tab-btn {
+      padding: 8px 14px; border: none; border-radius: 7px; background: transparent;
+      color: var(--muted); font-size: 0.85rem; font-weight: 600; white-space: nowrap;
+      transition: background 150ms ease, color 150ms ease;
+    }
+    .tab-btn.is-active { background: var(--brown); color: #FAF8F4; }
+    .tab-btn:not(.is-active):hover { color: var(--brown); }
+
+    /* Kompetensi */
+    .comp-box {
+      background: var(--surface); border: 1px solid var(--khaki-border);
+      border-radius: 12px; padding: 28px;
+    }
+    .comp-panel { display: none; }
+    .comp-panel.is-active { display: block; }
+    .comp-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 32px; align-items: start; }
+    .comp-title { font-size: 1.35rem; font-weight: 700; margin-bottom: 10px; line-height: 1.25; }
+    .comp-summary { font-size: 0.94rem; color: var(--muted); }
+    .clean-list { list-style: none; display: grid; gap: 10px; }
+    .clean-list li { position: relative; padding-left: 18px; font-size: 0.92rem; color: var(--brown); }
+    .clean-list li::before {
+      content: ""; position: absolute; left: 0; top: 10px;
+      width: 6px; height: 2px; background: var(--gold);
+    }
+
+    /* Pengalaman */
+    .exp-stack { display: grid; gap: 18px; }
+    .exp-card {
+      background: var(--surface); border: 1px solid var(--khaki-border);
+      border-radius: 12px; padding: 26px;
+    }
+    .exp-card.is-hidden { display: none; }
+    .exp-meta {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+      font-size: 0.8rem; color: var(--muted); margin-bottom: 12px;
+    }
+    .exp-index { font-family: "JetBrains Mono", monospace; font-weight: 600; color: var(--gold); }
+    .exp-body { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 28px; align-items: start; }
+    .exp-company { font-size: 1.28rem; font-weight: 700; margin-bottom: 4px; }
+    .exp-role { font-size: 0.92rem; font-weight: 600; color: var(--gold); margin-bottom: 10px; }
+    .exp-desc { font-size: 0.9rem; color: var(--muted); }
+
+    /* Kontak */
+    .contact-box {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 32px;
+      background: var(--brown); color: #FAF8F4; border-radius: 14px; padding: 36px;
+    }
+    .contact-box .section-title { color: #FAF8F4; }
+    .contact-lead { color: #DDD2BE; font-size: 0.95rem; margin: 10px 0 22px; max-width: 48ch; }
+    .contact-info { display: grid; gap: 10px; font-size: 0.9rem; color: #EDE5D4; }
+    .contact-form { display: grid; gap: 14px; }
+    .field-label { display: block; font-size: 0.8rem; color: #DDD2BE; margin-bottom: 6px; }
+    .field-input, .field-select, .field-textarea {
+      width: 100%; padding: 10px 14px; border-radius: 8px;
+      border: 1px solid rgba(237, 229, 212, 0.25); background: rgba(255, 255, 255, 0.08);
+      color: #FAF8F4; font-family: inherit; font-size: 0.9rem;
+    }
+    .field-select option { color: var(--brown); background: #FAF8F4; }
+    .field-textarea { min-height: 84px; resize: vertical; }
+    .btn-gold {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: var(--gold-bright); color: #1E130D; font-weight: 700;
+      padding: 11px 20px; border-radius: 8px; border: none; font-size: 0.9rem;
+    }
+    .btn-gold:hover { background: #D7AD4C; }
+
+    footer {
+      padding: 28px 0 40px; border-top: 1px solid var(--khaki-border);
+      font-size: 0.84rem; color: var(--muted);
+    }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+
+    @media (max-width: 900px) {
+      .nav { display: none; }
+      .hero-split, .prose-grid, .comp-grid, .exp-body, .contact-box { grid-template-columns: 1fr; }
+      .biodata-strip { grid-template-columns: repeat(2, 1fr); }
+      .biodata-cell:nth-child(2) { border-right: none; }
+      .biodata-cell:nth-child(1), .biodata-cell:nth-child(2) { border-bottom: 1px solid var(--khaki-border); }
+    }
+    @media (max-width: 540px) {
+      .biodata-strip { grid-template-columns: 1fr; }
+      .biodata-cell { border-right: none; border-bottom: 1px solid var(--khaki-border); }
+      .biodata-cell:last-child { border-bottom: none; }
+      .contact-box { padding: 24px; }
+    }
+    @media print {
+      .topbar, .no-print { display: none !important; }
+      body { background: #FFFFFF; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">Wahyu Gustian</a>
+      <nav class="nav" aria-label="Navigasi Utama">
+        <a href="#profil">Profil</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <a href="https://wa.me/6285934427357" target="_blank" rel="noopener noreferrer" class="btn-primary">
+        Hubungi WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero-split">
+        <div class="hero-left">
+          <p class="kicker">Jakarta · Profesional Keamanan, Logistik &amp; Pemeliharaan Fasilitas</p>
+          <h1 class="hero-title">Integritas Pengamanan, Ketelitian Teknis, dan Ketangkasan Operasional.</h1>
+          <p class="hero-lead">
+            Profesional muda kelahiran Jakarta dengan postur proporsional dan kesiapan fisik prima. Memiliki pengalaman terpadu sebagai Security Guard dan Teknisi Perbaikan Mesin ATM, operasional armada bus pariwisata, serta pengamanan dan kebersihan lingkungan rumah sakit.
+          </p>
+          <div class="hero-actions no-print">
+            <a href="https://wa.me/6285934427357" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              WhatsApp · 0859-3442-7357
+            </a>
+            <button type="button" class="btn-secondary" onclick="window.print()">Cetak / Simpan PDF</button>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-crest-stage">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero-svg-crest" aria-hidden="true">
+              <path d="M60 8L106 26V57C106 84 86.5 106.5 60 113C33.5 106.5 14 84 14 57V26L60 8Z" fill="#2B1D14" stroke="#A97C24" stroke-width="4"/>
+              <path d="M60 18L95 31.8V56.5C95 77.6 80 95.8 60 101.2C40 95.8 25 77.6 25 56.5V31.8L60 18Z" fill="#EDE5D4"/>
+              <path d="M60 30L81 38.5V55.8C81 70.8 71.8 83.6 60 88C48.2 83.6 39 70.8 39 55.8V38.5L60 30Z" fill="#2B1D14"/>
+              <path d="M60 43L64.5 52.6L75 54L67.3 61.3L69.3 71.8L60 66.7L50.7 71.8L52.7 61.3L45 54L55.5 52.6L60 43Z" fill="#C99D3B"/>
+            </svg>
+            <p class="crest-caption">Standar Identitas Satpam Indonesia</p>
+            <p class="crest-sub">Security Guard · Teknisi ATM · Kurir · Cleaning Service</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="biodata-strip" aria-label="Ringkasan Biodata">
+        <div class="biodata-cell">
+          <div class="biodata-label">Tempat, Tanggal Lahir</div>
+          <div class="biodata-value">Jakarta, 5 Agustus 1999</div>
+        </div>
+        <div class="biodata-cell">
+          <div class="biodata-label">Postur Fisik</div>
+          <div class="biodata-value mono">175 cm · 65 kg</div>
+        </div>
+        <div class="biodata-cell">
+          <div class="biodata-label">Kompetensi Dasar</div>
+          <div class="biodata-value">Security · Kurir · Cleaning</div>
+        </div>
+        <div class="biodata-cell">
+          <div class="biodata-label">WhatsApp Aktif</div>
+          <div class="biodata-value mono">0859-3442-7357</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="profil" class="section">
+      <div class="section-head">
+        <div>
+          <p class="kicker">01. Profil &amp; Etos Kerja</p>
+          <h2 class="section-title">Ringkasan Profesional</h2>
+        </div>
+      </div>
+      <div class="prose-grid">
+        <div class="prose">
+          <p>
+            Sebagai tenaga operasional dan pengamanan lapangan, saya menjunjung tinggi kedisiplinan waktu, kepatuhan terhadap standar prosedur operasional (SOP), serta etika pelayanan yang santun namun tegas. Latar belakang saya mencakup pengamanan fasilitas perbankan dan penanganan teknis ringan mesin ATM yang menuntut kejujuran serta ketelitian tinggi.
+          </p>
+          <p>
+            Di luar tugas pengamanan statis dan patroli, saya terbiasa bergerak cepat dalam operasional kurir, pengendalian ketertiban armada transportasi pariwisata, hingga menjaga sterilitas dan kenyamanan fasilitas publik di lingkungan rumah sakit. Kombinasi tiga keahlian dasar—Security, Kurir, dan Cleaning Service—membuat saya adaptif untuk ditempatkan pada unit kerja yang membutuhkan keandalan menyeluruh.
+          </p>
+        </div>
+        <div class="values-stack">
+          <div class="value-row">
+            <div class="value-title">01. Kewaspadaan &amp; Integritas</div>
+            <div class="value-detail">Terbiasa menjaga objek vital seperti unit ATM perbankan dan akses rumah sakit dengan prinsip kehati-hatian, kejujuran, dan pelaporan akurat.</div>
+          </div>
+          <div class="value-row">
+            <div class="value-title">02. Ketangkasan &amp; Mobilitas</div>
+            <div class="value-detail">Memiliki kondisi fisik prima dengan tinggi 175 cm dan berat 65 kg untuk menunjang patroli berkala, pengawalan operasional, maupun pengiriman kurir.</div>
+          </div>
+          <div class="value-row">
+            <div class="value-title">03. Kerapian &amp; Tata Lingkungan</div>
+            <div class="value-detail">Menguasai standar pemeliharaan kebersihan area kerja dan fasilitas umum agar lingkungan operasional senantiasa tertib, aman, dan higienis.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="keahlian" class="section">
+      <div class="section-head">
+        <div>
+          <p class="kicker">02. Kompetensi Inti</p>
+          <h2 class="section-title">Keahlian Dasar &amp; Operasional</h2>
+          <p class="section-sub">Pilih bidang keahlian untuk meninjau rincian tugas dan standar pelaksanaan di lapangan.</p>
+        </div>
+        <div class="segmented" role="tablist" aria-label="Filter Keahlian">
+          <button type="button" class="tab-btn is-active" data-comp-tab="security" aria-selected="true">Security &amp; Pengamanan</button>
+          <button type="button" class="tab-btn" data-comp-tab="atm" aria-selected="false">Teknisi Mesin ATM</button>
+          <button type="button" class="tab-btn" data-comp-tab="kurir" aria-selected="false">Kurir &amp; Logistik</button>
+          <button type="button" class="tab-btn" data-comp-tab="cleaning" aria-selected="false">Cleaning Service</button>
+        </div>
+      </div>
+      <div class="comp-box">
+        <div class="comp-panel is-active" data-comp-panel="security">
+          <div class="comp-grid">
+            <div>
+              <p class="kicker">Standar Operasional · Security &amp; Pengamanan</p>
+              <h3 class="comp-title">Pengamanan Fisik, Kontrol Akses &amp; Patroli Area</h3>
+              <p class="comp-summary">Menjaga keamanan aset, ketertiban pengunjung, serta pencegahan potensi gangguan keamanan melalui pengawasan aktif dan prosedur pelaporan yang tertib.</p>
+            </div>
+            <ul class="clean-list">
+              <li>Pemeriksaan identitas tamu, kendaraan, dan kontrol akses keluar-masuk area gedung maupun fasilitas vital.</li>
+              <li>Patroli berkala titik rawan, pemantauan kondisi lingkungan kerja, serta penanganan awal situasi darurat.</li>
+              <li>Komunikasi pelayanan yang humanis, tegas, dan sigap dalam mengarahkan nasabah, penumpang, maupun pasien.</li>
+              <li>Penyusunan buku mutasi jaga dan laporan serah terima tugas secara rapi dan akuntabel.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="comp-panel" data-comp-panel="atm">
+          <div class="comp-grid">
+            <div>
+              <p class="kicker">Standar Operasional · Teknisi Mesin ATM</p>
+              <h3 class="comp-title">Dukungan Teknis &amp; Pemeliharaan Unit ATM</h3>
+              <p class="comp-summary">Pengalaman lapangan dalam menjaga kesiapan operasional mesin ATM sekaligus menjamin keamanan fisik unit selama proses pengecekan maupun perbaikan.</p>
+            </div>
+            <ul class="clean-list">
+              <li>Inspeksi kondisi fisik terminal ATM, kelayakan perangkat pembaca kartu, layar, serta kebersihan ruang bilik ATM.</li>
+              <li>Penanganan kendala teknis ringan di lapangan (troubleshooting awal) agar unit segera kembali beroperasi normal.</li>
+              <li>Pengamanan ketat area sekitar mesin saat proses pengecekan teknis maupun pengisian/penanganan berlangsung.</li>
+              <li>Koordinasi cepat dengan tim teknis pusat dan pencatatan log gangguan perangkat secara sistematis.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="comp-panel" data-comp-panel="kurir">
+          <div class="comp-grid">
+            <div>
+              <p class="kicker">Standar Operasional · Kurir &amp; Logistik</p>
+              <h3 class="comp-title">Pengiriman Dokumen, Paket &amp; Dukungan Mobilitas</h3>
+              <p class="comp-summary">Kecekatan dalam distribusi dokumen dan barang secara tepat waktu dengan mengutamakan keamanan paket serta penguasaan rute wilayah Jabodetabek.</p>
+            </div>
+            <ul class="clean-list">
+              <li>Pengiriman dokumen penting dan barang operasional tepat waktu dengan bukti serah terima yang jelas.</li>
+              <li>Pemahaman rute jalan utama dan alternatif di area Jakarta dan sekitarnya untuk efisiensi waktu tempuh.</li>
+              <li>Pemeriksaan kondisi fisik paket sebelum dan sesudah pengantaran guna memastikan tidak ada kerusakan atau selisih.</li>
+              <li>Sikap ramah dan profesional saat berinteraksi langsung dengan penerima maupun mitra instansi.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="comp-panel" data-comp-panel="cleaning">
+          <div class="comp-grid">
+            <div>
+              <p class="kicker">Standar Operasional · Cleaning Service</p>
+              <h3 class="comp-title">Kebersihan Fasilitas, Sanitasi &amp; Tata Ruang</h3>
+              <p class="comp-summary">Penerapan standar kebersihan menyeluruh untuk area perkantoran, armada transportasi, hingga lingkungan rumah sakit yang menuntut higienitas tinggi.</p>
+            </div>
+            <ul class="clean-list">
+              <li>Pembersihan rutin area lobi, koridor, kaca, fasilitas sanitasi, dan ruang tunggu pengunjung secara menyeluruh.</li>
+              <li>Penggunaan bahan pembersih dan peralatan kerja sesuai peruntukan material lantai, kaca, maupun interior kabin.</li>
+              <li>Pengelolaan pemilahan sampah harian serta menjaga kerapian tata letak fasilitas umum agar nyaman digunakan.</li>
+              <li>Ketelitian terhadap detail kebersihan di area dengan standar higienitas tinggi seperti lingkungan medis.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pengalaman" class="section">
+      <div class="section-head">
+        <div>
+          <p class="kicker">03. Rekam Jejak</p>
+          <h2 class="section-title">Pengalaman Kerja</h2>
+          <p class="section-sub">Pengalaman lintas sektor perbankan, transportasi pariwisata, dan pelayanan kesehatan.</p>
+        </div>
+        <div class="segmented" role="group" aria-label="Filter Pengalaman">
+          <button type="button" class="tab-btn is-active" data-exp-filter="all">Semua</button>
+          <button type="button" class="tab-btn" data-exp-filter="keamanan">Keamanan &amp; ATM</button>
+          <button type="button" class="tab-btn" data-exp-filter="transportasi">Transportasi</button>
+          <button type="button" class="tab-btn" data-exp-filter="kesehatan">Rumah Sakit</button>
+        </div>
+      </div>
+      <div class="exp-stack">
+        <article class="exp-card" data-exp-cat="keamanan">
+          <div class="exp-meta">
+            <span class="exp-index">01</span>
+            <span>Keamanan &amp; Perbankan</span>
+            <span aria-hidden="true">·</span>
+            <span>Layanan Perbankan &amp; Pengelolaan ATM</span>
+          </div>
+          <div class="exp-body">
+            <div>
+              <h3 class="exp-company">PT Kelola Arta Jasa</h3>
+              <p class="exp-role">Security Guard &amp; Teknisi Perbaikan Mesin ATM</p>
+              <p class="exp-desc">Menjalankan peran ganda dalam memastikan keamanan fisik lokasi mesin ATM sekaligus mendukung pemeliharaan dan perbaikan teknis ringan agar layanan transaksi nasabah tetap berjalan lancar.</p>
+            </div>
+            <ul class="clean-list">
+              <li>Melakukan pengamanan unit dan area bilik mesin ATM dari potensi tindak kejahatan, skimming, maupun vandalisme.</li>
+              <li>Melaksanakan pengecekan berkala fungsi perangkat serta perbaikan teknis ringan pada mesin ATM di lapangan.</li>
+              <li>Berkoordinasi aktif dengan tim monitoring dan teknisi pusat dalam melaporkan status kesiapan mesin.</li>
+              <li>Menjaga kerahasiaan prosedur operasional perbankan serta ketertiban selama penanganan unit berlangsung.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp-card" data-exp-cat="transportasi">
+          <div class="exp-meta">
+            <span class="exp-index">02</span>
+            <span>Transportasi Pariwisata</span>
+            <span aria-hidden="true">·</span>
+            <span>Transportasi &amp; Jasa Pariwisata</span>
+          </div>
+          <div class="exp-body">
+            <div>
+              <h3 class="exp-company">PT Gumara Transport (Bus Pariwisata)</h3>
+              <p class="exp-role">Operasional Lapangan &amp; Pengamanan Armada</p>
+              <p class="exp-desc">Mendukung kelancaran operasional armada bus pariwisata mulai dari kesiapan unit di pool, keamanan barang penumpang, hingga ketertiban dan kebersihan selama rangkaian perjalanan.</p>
+            </div>
+            <ul class="clean-list">
+              <li>Mengawasi keamanan unit bus pariwisata, area parkir, serta barang bawaan dan bagasi penumpang.</li>
+              <li>Memastikan kondisi kebersihan dan kerapian kabin armada sebelum maupun sesudah jadwal keberangkatan.</li>
+              <li>Membantu kelancaran naik-turun penumpang serta berkoordinasi dengan pengemudi untuk ketepatan operasional.</li>
+              <li>Menjaga ketertiban dan memberikan pelayanan responsif kepada rombongan selama bertugas di lapangan.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="exp-card" data-exp-cat="kesehatan">
+          <div class="exp-meta">
+            <span class="exp-index">03</span>
+            <span>Fasilitas Kesehatan</span>
+            <span aria-hidden="true">·</span>
+            <span>Pelayanan Rumah Sakit</span>
+          </div>
+          <div class="exp-body">
+            <div>
+              <h3 class="exp-company">RS Grand Family</h3>
+              <p class="exp-role">Petugas Keamanan &amp; Kebersihan Lingkungan (Security &amp; Cleaning Service)</p>
+              <p class="exp-desc">Berperan menjaga keamanan lingkungan rumah sakit serta memastikan standar kebersihan dan kenyamanan fasilitas pelayanan kesehatan bagi pasien, keluarga, dan tenaga medis.</p>
+            </div>
+            <ul class="clean-list">
+              <li>Mengatur akses keluar-masuk pengunjung, pasien, dan kendaraan di area rumah sakit secara tertib dan ramah.</li>
+              <li>Melaksanakan patroli berkala di area gedung, ruang tunggu, dan akses vital guna menjaga situasi tetap kondusif.</li>
+              <li>Menjaga kebersihan dan sanitasi area publik rumah sakit sesuai standar higienitas lingkungan kesehatan.</li>
+              <li>Memberikan bantuan informasi awal dan mengarahkan pengunjung dengan sikap sigap serta penuh empati.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="kontak" class="section">
+      <div class="contact-box">
+        <div>
+          <p class="kicker" style="color: #C99D3B;">04. Kontak &amp; Kesiapan Penempatan</p>
+          <h2 class="section-title">Siap Bergabung &amp; Berkontribusi</h2>
+          <p class="contact-lead">Tersedia untuk jadwal wawancara maupun penempatan kerja di bidang Security, Teknisi Pendukung ATM, Kurir, maupun Cleaning Service.</p>
+          <div class="contact-info">
+            <div>Nama Lengkap: <strong>Wahyu Gustian</strong></div>
+            <div>TTL: Jakarta, 5 Agustus 1999</div>
+            <div>Fisik: <span class="mono">175 cm / 65 kg</span></div>
+            <div>WhatsApp / Telepon: <strong class="mono">0859-3442-7357</strong></div>
+          </div>
+        </div>
+        <form class="contact-form no-print" id="waForm">
+          <div>
+            <label class="field-label" for="posSelect">Posisi yang Ditawarkan</label>
+            <select id="posSelect" class="field-select">
+              <option value="Security Guard">Security Guard / Pengamanan</option>
+              <option value="Teknisi Perbaikan Mesin ATM">Teknisi Perbaikan Mesin ATM</option>
+              <option value="Kurir / Operasional Logistik">Kurir / Operasional Logistik</option>
+              <option value="Cleaning Service">Cleaning Service / Kebersihan</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="senderOrg">Nama Perusahaan / HRD (Opsional)</label>
+            <input id="senderOrg" type="text" class="field-input" placeholder="Contoh: HRD PT Sejahtera" />
+          </div>
+          <div>
+            <label class="field-label" for="msgText">Catatan Tambahan</label>
+            <textarea id="msgText" class="field-textarea" placeholder="Jadwal wawancara atau lokasi penempatan..."></textarea>
+          </div>
+          <button type="submit" class="btn-gold">Kirim Pesan via WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div class="footer-inner">
+      <span>Wahyu Gustian · Jakarta, Indonesia</span>
+      <span>Identitas Profesional Satpam Indonesia · WhatsApp 0859-3442-7357</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var compTabs = document.querySelectorAll('[data-comp-tab]');
+      var compPanels = document.querySelectorAll('[data-comp-panel]');
+      compTabs.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-comp-tab');
+          compTabs.forEach(function (b) {
+            b.classList.remove('is-active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          compPanels.forEach(function (p) {
+            p.classList.toggle('is-active', p.getAttribute('data-comp-panel') === target);
+          });
+          btn.classList.add('is-active');
+          btn.setAttribute('aria-selected', 'true');
+        });
+      });
+
+      var expButtons = document.querySelectorAll('[data-exp-filter]');
+      var expCards = document.querySelectorAll('[data-exp-cat]');
+      expButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-exp-filter');
+          expButtons.forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          expCards.forEach(function (card) {
+            var match = filter === 'all' || card.getAttribute('data-exp-cat') === filter;
+            card.classList.toggle('is-hidden', !match);
+          });
+        });
+      });
+
+      var waForm = document.getElementById('waForm');
+      if (waForm) {
+        waForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var pos = document.getElementById('posSelect').value;
+          var org = document.getElementById('senderOrg').value.trim();
+          var note = document.getElementById('msgText').value.trim();
+          var lines = [
+            'Halo Wahyu Gustian,',
+            org ? 'Saya dari ' + org + ' ingin menghubungi terkait peluang kerja posisi ' + pos + '.' : 'Saya ingin menghubungi Anda terkait peluang kerja posisi ' + pos + '.',
+            note ? 'Catatan: ' + note : ''
+          ].filter(Boolean);
+          var url = 'https://wa.me/6285934427357?text=' + encodeURIComponent(lines.join('\n'));
+          window.location.href = url;
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
